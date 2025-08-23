@@ -45,6 +45,8 @@ Below is a mapping from Autotools `configure` script options (as for v28.1) to t
 | `--with-experimental-kernel-lib` | `BUILD_KERNEL_LIB` | `${BUILD_UTIL_CHAINSTATE}` |
 | `--with-daemon` | `BUILD_DAEMON` | `ON` |
 | `--with-gui` | `BUILD_GUI` | `OFF` |
+| `--with-gui=qt5` | `BUILD_GUI` `WITH_QT_VERSION=5` | `OFF` |
+| (Qt6 GUI) | `BUILD_GUI` `WITH_QT_VERSION=6` | `OFF` |
 | `--with-qtdbus` | `WITH_DBUS`| `${BUILD_GUI}` |
 | `--with-incompatible-bdb` | `WARN_INCOMPATIBLE_BDB` | `ON` |
 | `--with-boost` | `Boost_INCLUDE_DIR` | \< empty \> |
